@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+data/processed/*
+!data/*/.gitkeep
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

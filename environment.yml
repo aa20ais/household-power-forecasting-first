@@ -1,0 +1,16 @@
+name: household-power
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - pytest
+  - pip
+  - pip:
+      - torch
+      - chronos-forecasting

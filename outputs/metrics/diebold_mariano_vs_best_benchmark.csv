@@ -1,0 +1,12 @@
+DM,p_value,model,versus
+1.5700113357962138,0.1168838861136336,mean,seasonal_naive_daily
+6.039381831121851,2.5623358196293508e-09,naive,seasonal_naive_daily
+1.4361515997442724,0.15142524193100299,seasonal_naive_weekly,seasonal_naive_daily
+6.041348308931819,2.532889126946445e-09,drift,seasonal_naive_daily
+-3.6395527925568074,0.00029411026780764194,sarimax,seasonal_naive_daily
+-4.079265421382078,5.060792759961256e-05,feature_model,seasonal_naive_daily
+0.30693944020026714,0.7589846965891041,foundation_model,seasonal_naive_daily
+-3.721909404318982,0.00021429924800515793,sarimax_exog,seasonal_naive_daily
+-4.079265421382078,5.060792759961256e-05,feature_model_base,seasonal_naive_daily
+-3.571819280986312,0.0003798641532908036,feature_model_measured,seasonal_naive_daily
+-11.734960744241771,4.685804100557543e-29,feature_model_conditional,seasonal_naive_daily

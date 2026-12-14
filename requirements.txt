@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+pytest
+# Foundation model (Chronos). Needs torch; on Colab torch is preinstalled.
+torch
+chronos-forecasting
